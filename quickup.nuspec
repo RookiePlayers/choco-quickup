@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>quickup</id>
+    <version>1.2.0</version>
+    <title>Quickup Workspace Setup</title>
+    <authors>Olamide Ogunlade</authors>
+    <owners>Olamide Ogunlade</owners>
+    <projectUrl>https://github.com/RookiePlayers/Quickup</projectUrl>
+    <licenseUrl>https://github.com/RookiePlayers/Quickup/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>
+      Quickup is a cross-platform one-command workspace setup tool that bootstraps repositories, dependencies, and environments automatically.
+    </description>
+    <summary>Automate your dev environment setup with one command.</summary>
+    <tags>devsetup onboarding workspace automation quickup</tags>
+  </metadata>
+</package>
